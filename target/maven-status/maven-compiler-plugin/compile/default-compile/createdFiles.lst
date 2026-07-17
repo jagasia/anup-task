@@ -1,0 +1,16 @@
+com\canadalife\demo\config\CorsConfig.class
+com\canadalife\demo\controller\MyUserController.class
+com\canadalife\demo\repository\MyUserRepository.class
+com\canadalife\demo\controller\ProductController.class
+com\canadalife\demo\service\ProductService.class
+com\canadalife\demo\entity\MyUser.class
+com\canadalife\demo\helper\AuthResponse.class
+com\canadalife\demo\helper\AuthRequest.class
+com\canadalife\demo\config\OpenApiConfig.class
+com\canadalife\demo\service\JwtService.class
+com\canadalife\demo\ProductJwtApiApplication.class
+com\canadalife\demo\service\MyUserDetailsService.class
+com\canadalife\demo\config\MySecurityConfiguration.class
+com\canadalife\demo\repository\ProductRepository.class
+com\canadalife\demo\filter\JwtAuthenticationFilter.class
+com\canadalife\demo\entity\Product.class
